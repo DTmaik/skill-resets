@@ -1,8 +1,10 @@
 {
     "files": {
-        "module.json": "f35e7b9dfa86752e81170d1fce7f91ef77df7705cd8bad7c726ef1e2a0036103",
-        "index.js": "5c4564c253fd9f4a24f7478a42a89ad672c6cec1e9fb2bf1be6f3f2a32fc811f",
-        "settings_migrator.js": "6fd9e73e558485b28b888f9cae297dd18977316ad5ec77edc88aa7b80b2a9b7e",
-        "README.md": "81023409b81da64d94f44635aa62930f9c5db7a2032a4b3132ab7c9117dd9c6a"
+        "README.md": "08ded1bc166017ff6cfe29cb16f5e7d048bf7a06f5fe91883daaa376d67a201a",
+        "defs/S_QUEST_EVENT_MESSAGE.1.def": "91bd2e565cdadeeb8e22acd0bd947437bc3024801c95bb1f8f2cbc0011099c0d",
+        "index.js": "e04f7c3c38eabee9cce79bc1775f9a03f5f75cf971086bd05093725217ea9b19",
+        "module.json": "4944050f3ce3b52a08de22b41635fef1e53f56401af4cd5ca0287cf46c32560b",
+        "settings_migrator.js": "6f587c8fbbde7f747c1c11e3abfca3ba4985a6dd0f7471aa85afd7d1dcd71a6d",
+        "skills.json": "a209251453b5ff68b3e6420b51a12c5ff359aba0a650fb00cd4769c7d9dfa754"
     }
 }

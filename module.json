@@ -1,14 +1,19 @@
 {
     "name": "skill-resets",
-    "author": "Caali / SaltyMonkey / eemj",
-    "description": "Pops up an on-screen message whenever a skill's cooldown is reset.",
-    "version": "2.0",
+    "author": "Caali, SaltyMonkey, eemj, DTmaik",
+    "description": "Shows a message with the skill icon whenever a skill's cooldown is reset.",
+    "version": "2.2",
     "options": {
-        "cliName": "SkillResets",
+        "cliName": "Skill Resets",
         "guiName": "Skill Resets",
-        "settingsVersion": 3,
+        "settingsVersion": 8,
         "settingsFile": "config.json",
-        "settingsMigrator": "settings_migrator.js"
+        "settingsMigrator": "settings_migrator.js",
+        "reloadable": true
     },
-    "servers": ["https://raw.githubusercontent.com/tera-toolbox-mods/skill-resets/master/"]
+    "servers": [
+        "https://raw.githubusercontent.com/DTmaik/skill-resets/master/"
+    ],
+    "supportUrl": "https://github.com/DTmaik/skill-resets/issues",
+    "disableAutoUpdate": false
 }
