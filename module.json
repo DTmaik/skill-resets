@@ -2,7 +2,7 @@
     "name": "skill-resets",
     "author": "Caali, SaltyMonkey, eemj, DTmaik",
     "description": "Shows a message with the skill icon whenever a skill's cooldown is reset.",
-    "version": "2.2",
+    "version": "2.3.1",
     "options": {
         "cliName": "Skill Resets",
         "guiName": "Skill Resets",

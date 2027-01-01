@@ -1,6 +1,6 @@
 # Skill Resets
 
-A TERA Toolbox mod for Classic TERA.
+A TERA Toolbox mod for Classic TERA and Patch 100.
 
 Shows the skill icon and name in the middle of the screen whenever a skill's cooldown is reset.
 
